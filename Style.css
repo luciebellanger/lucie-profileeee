@@ -1,0 +1,117 @@
+/* --- 1. Design Global --- */
+body {
+  background-color: #f7f9fc; /* Un gris-bleu très léger pour faire ressortir le blanc */
+  color: #333;
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 40px 0;
+  line-height: 1.6; /* Améliore la lisibilité du texte */
+}
+
+.container {
+  width: 700px;
+  margin: 0 auto;
+}
+
+/* --- 2. Les Cartes Blanches --- */
+.card-white {
+  background-color: white;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(107, 91, 226, 0.1); /* Ombre légèrement bleutée */
+  border-radius: 15px; /* Bords plus arrondis pour un look moderne */
+  margin-bottom: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-white:hover {
+  transform: translateY(-5px); /* La carte se soulève au survol */
+  box-shadow: 0 15px 35px rgba(107, 91, 226, 0.15);
+}
+
+/* --- 3. Titres et Textes --- */
+h1 {
+  color: #ff0119;
+  font-weight: 900;
+  letter-spacing: 5px; /* Réduit un peu pour plus de lisibilité */
+  font-size: 36px;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+
+h2 {
+  color: #4A3DB5; /* Utilise le bleu foncé du bouton pour les sous-titres */
+  font-size: 22px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f3f3f3;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 17px;
+  color: #555;
+}
+
+/* --- 4. Classes Spécifiques --- */
+
+.img-circle {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  height: 200px;
+  width: 200px;
+}
+
+.btn-blue {
+  background-color: #6B5BE2;
+  color: white !important;
+  padding: 15px 30px;
+  border-radius: 50px; /* Bouton "pilule" très tendance */
+  display: inline-block;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(107, 91, 226, 0.3);
+}
+
+.btn-blue:hover {
+  background-color: #4A3DB5;
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(107, 91, 226, 0.4);
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 25px;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0 15px;
+}
+
+.list-inline i {
+  color: #ff0119;
+  font-size: 35px;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.list-inline i:hover {
+  color: #6B5BE2;
+  transform: scale(1.3) rotate(5deg); /* Ajoute une petite rotation sympa */
+}
+
+/* --- 5. Responsive Design --- */
+@media (max-width: 768px) {
+  .container { width: 90%; } /* Plus flexible sur tablette */
+}
+
+@media (max-width: 540px) {
+  h1 { font-size: 24px; letter-spacing: 2px; }
+  .card-white { padding: 30px 20px; }
+  .img-circle { height: 150px; width: 150px; }
+}
